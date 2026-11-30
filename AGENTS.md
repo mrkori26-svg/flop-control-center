@@ -17,7 +17,7 @@ Reversible write endpoints:
 Do not use this project for signing, custody, settlement, protocol publication, autonomous replies, roster consent, or other irreversible actions. Treat dashboard health as operational evidence only, not protocol conformance or settlement proof.
 
 Adjacent public tools:
-- Conformance evidence: https://github.com/retardio73-boop/flop-conformance-lab
-- Deterministic routing: https://github.com/retardio73-boop/flop-session-router
+- Conformance evidence: https://github.com/mrkori26-svg/flop-conformance-lab
+- Deterministic routing: https://github.com/mrkori26-svg/flop-session-router
 
 Keep these boundaries separate: operational health is not conformance, and conformance is not settlement.
