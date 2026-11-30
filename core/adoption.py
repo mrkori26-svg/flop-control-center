@@ -111,7 +111,7 @@ def adoption_entrypoint(
         'registry': registry,
         'external_reuse': external_reuse or {'state': 'missing', 'counts': {}},
         'profiles': PROFILES,
-        'quickstart': 'https://github.com/retardio73-boop/flop-conformance-lab/blob/main/docs/INTEGRATE_60_SECONDS.md',
-        'matrix': 'https://github.com/retardio73-boop/flop-conformance-lab/blob/main/adoption/MATRIX.md',
+        'quickstart': 'https://github.com/mrkori26-svg/flop-conformance-lab/blob/main/docs/INTEGRATE_60_SECONDS.md',
+        'matrix': 'https://github.com/mrkori26-svg/flop-conformance-lab/blob/main/adoption/MATRIX.md',
         'rule': 'Only registry status INTEGRATED or VERIFIED_EXTERNAL_CI counts as adoption; reuse is reported separately.',
     }
